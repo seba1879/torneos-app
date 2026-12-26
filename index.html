@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Torneos de Fútbol</title>
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: system-ui, -apple-system, sans-serif; margin: 0; padding: 16px; background: #f5f5f5; color: #222; }
+  header { display: flex; justify-content: space-between; align-items: center; background: #fff; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+  h1, h2, h3, h4 { margin: 0 0 12px 0; }
+  .btn { background: #1a73e8; color: white; border: none; padding: 8px 16px; border-radius: 4px; cursor: pointer; font-size: 14px; }
+  .btn:hover { background: #1557b0; }
+  .btn-danger { background: #d93025; }
+  .btn-secondary { background: #666; }
+  .btn-small { padding: 4px 8px; font-size: 12px; }
+  .card { background: #fff; border-radius: 8px; padding: 16px; margin-bottom: 12px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+  .input { width: 100%; padding: 8px; margin-bottom: 8px; border: 1px solid #ccc; border-radius: 4px; font-size: 14px; }
+  label { display: block; margin-bottom: 4px; font-size: 12px; color: #666; }
+  .bell { position: relative; cursor: pointer; font-size: 20px; padding: 4px; }
+  .bell-count { position: absolute; top: -4px; right: -4px; background: #d93025; color: white; border-radius: 10px; padding: 1px 6px; font-size: 10px; font-weight: bold; }
+  .tabs { display: flex; gap: 4px; margin-bottom: 16px; flex-wrap: wrap; }
+  .tab { padding: 8px 16px; border: 1px solid #ccc; background: #fff; cursor: pointer; border-radius: 4px; }
+  .tab.active { background: #1a73e8; color: white; border-color: #1a73e8; }
+  .notification { padding: 12px; border-left: 4px solid #1a73e8; background: #e8f0fe; margin-bottom: 8px; border-radius: 4px; }
+  .notification.read { border-left-color: #ccc; background: #f5f5f5; }
+  .row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  small { color: #666; }
+  .error { background: #fce8e6; color: #c5221f; padding: 8px; border-radius: 4px; margin-bottom: 12px; }
+  .success { background: #e6f4ea; color: #137333; padding: 8px; border-radius: 4px; margin-bottom: 12px; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>⚽ Torneos de Fútbol</h1>
+  <div id="header-actions" class="row"></div>
+</header>
+
+<div id="message-area"></div>
+<main id="main-area"></main>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
